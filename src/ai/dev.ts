@@ -1,1 +1,5 @@
-// Flows will be imported for their side effects in this file.
+import { config } from 'dotenv';
+config();
+
+import '@/ai/flows/seo-product-title-generator.ts';
+import '@/ai/flows/seo-meta-description-generator.ts';
