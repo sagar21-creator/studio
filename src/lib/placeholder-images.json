@@ -3,43 +3,43 @@
     {
       "id": "spoon-white-plastic",
       "description": "A pile of clean white plastic spoons.",
-      "imageUrl": "https://images.unsplash.com/photo-1581622439977-24716a44548e?q=80&w=600",
+      "imageUrl": "https://images.unsplash.com/photo-1540487800723-f47a69acdf68?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cGxhc3RpYyUyMHNwb29uc3xlbnwwfHx8fDE3NjMyNzcyOTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "plastic spoons"
     },
     {
       "id": "plastic-carry-bag",
-      "description": "A person holding a reusable plastic grocery bag.",
-      "imageUrl": "https://images.unsplash.com/photo-1594326979632-0ed00998c7dc?q=80&w=600",
-      "imageHint": "grocery bag"
+      "description": "Colorful plastic shopping bags.",
+      "imageUrl": "https://images.unsplash.com/photo-1630381260512-e3fe55c11973?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzaG9wcGluZyUyMGJhZ3xlbnwwfHx8fDE3NjMyNzkzMzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "shopping bag"
     },
     {
       "id": "paper-dish-silver",
-      "description": "A stack of white disposable paper plates for snacks.",
-      "imageUrl": "https://images.unsplash.com/photo-1576365503602-7327d056d159?q=80&w=600",
+      "description": "A stack of white disposable paper plates.",
+      "imageUrl": "https://images.unsplash.com/photo-1731045972288-ec01422bc002?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwYXBlciUyMHBsYXRlc3xlbnwwfHx8fDE3NjMyNzcyOTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "paper plates"
     },
     {
       "id": "silver-insulated-bag",
-      "description": "A silver insulated bag used for food delivery parcels.",
-      "imageUrl": "https://images.unsplash.com/photo-1608632937941-f97e05797df5?q=80&w=600",
-      "imageHint": "delivery bag"
+      "description": "A silver insulated bag used for food delivery.",
+      "imageUrl": "https://images.unsplash.com/photo-1583496597573-1c72610522f6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxpbnN1bGF0ZWQlMjBiYWd8ZW58MHx8fHwxNzYzMjc3Mjk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "insulated bag"
     },
     {
       "id": "paper-glass-55",
       "description": "Stacked disposable paper cups.",
-      "imageUrl": "https://images.unsplash.com/photo-1551029088-333d26a11145?q=80&w=600",
+      "imageUrl": "https://images.unsplash.com/photo-1579161592903-d7fed66b4e8c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwYXBlciUyMGN1cHN8ZW58MHx8fHwxNzYzMjc3Mjk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "paper cups"
     },
     {
       "id": "water-glass-diamond",
-      "description": "Clear plastic drinking glasses with a diamond pattern.",
-      "imageUrl": "https://images.unsplash.com/photo-1620706249118-2433f5736696?q=80&w=600",
+      "description": "Clear plastic drinking glasses.",
+      "imageUrl": "https://images.unsplash.com/photo-1648688135643-2716ec8f4b24?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cGxhc3RpYyUyMGdsYXNzZXN8ZW58MHx8fHwxNzYzMjc3Mjk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "plastic glasses"
     },
     {
       "id": "plastic-dron-blow",
       "description": "Small white disposable plastic bowls.",
-      "imageUrl": "https://images.unsplash.com/photo-1567763745030-bfe9c51bec27?q=80&w=600",
+      "imageUrl": "https://images.unsplash.com/photo-1572186897334-cb0ad620e270?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwbGFzdGljJTIwYm93bHN8ZW58MHx8fHwxNzYzMjc3Mjk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "plastic bowls"
     }
   ]
