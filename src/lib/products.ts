@@ -21,7 +21,7 @@ export const products: Product[] = [
   {
     id: 'paper-dish-silver',
     name: 'Disposable Paper Dishes',
-    description: 'Disposable paper and elegant silver-coated dishes for any occasion.',
+    description: 'Disposable paper dishes, perfect for serving snacks at roadside stalls and events.',
     price: 12,
   },
   {
@@ -33,19 +33,19 @@ export const products: Product[] = [
   {
     id: 'paper-glass-55',
     name: 'Paper Glasses (55ml Pack)',
-    description: 'A bulk pack of 55ml paper glasses, suitable for serving water or other beverages.',
+    description: 'A bulk pack of 55ml paper glasses, suitable for serving tea, coffee, or water.',
     price: 1100,
   },
   {
     id: 'water-glass-diamond',
-    name: 'Diamond-Pattern Water Glasses',
-    description: 'Stylish diamond-patterned plastic water glasses available in 250ml, 300ml, and 350ml sizes.',
+    name: 'Water Glasses',
+    description: 'Stylish diamond-patterned plastic water glasses for drinking water or juice.',
     price: 35,
   },
   {
     id: 'plastic-dron-blow',
     name: 'Plastic Bowls (Dron)',
-    description: 'A wide range of plastic and silver-coated bowls (drons) in all sizes.',
+    description: 'A wide range of plastic and paper bowls (drons) in all sizes for various uses.',
     price: 25,
   },
 ];
