@@ -3,43 +3,43 @@
     {
       "id": "spoon-white-plastic",
       "description": "White plastic spoons in a pile",
-      "imageUrl": "https://images.unsplash.com/photo-1540487800723-f47a69acdf68?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cGxhc3RpYyUyMHNwb29uc3xlbnwwfHx8fDE3NjMyNzcyOTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1540487800723-f47a69acdf68?q=80&w=2070",
       "imageHint": "plastic spoons"
     },
     {
       "id": "plastic-carry-bag",
       "description": "Stack of colorful plastic carry bags",
-      "imageUrl": "https://images.unsplash.com/photo-1565803973888-271ea4068fa0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwbGFzdGljJTIwYmFnc3xlbnwwfHx8fDE3NjMyNzcyOTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1565803973888-271ea4068fa0?q=80&w=2070",
       "imageHint": "plastic bags"
     },
     {
       "id": "paper-dish-silver",
       "description": "Stack of paper and silver disposable dishes",
-      "imageUrl": "https://images.unsplash.com/photo-1731045972288-ec01422bc002?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwYXBlciUyMHBsYXRlc3xlbnwwfHx8fDE3NjMyNzcyOTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1731045972288-ec01422bc002?q=80&w=2070",
       "imageHint": "paper plates"
     },
     {
       "id": "silver-insulated-bag",
       "description": "Silver insulated bag for food delivery",
-      "imageUrl": "https://images.unsplash.com/photo-1637251393906-2e2c64e8aa37?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxpbnN1bGF0ZWQlMjBiYWd8ZW58MHx8fHwxNzYzMjc3Mjk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1637251393906-2e2c64e8aa37?q=80&w=2070",
       "imageHint": "insulated bag"
     },
     {
       "id": "paper-glass-55",
       "description": "Large pack of 55ml paper glasses",
-      "imageUrl": "https://images.unsplash.com/photo-1649179155100-d8bef005bc47?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwYXBlciUyMGN1cHN8ZW58MHx8fHwxNzYzMjc3Mjk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1649179155100-d8bef005bc47?q=80&w=2070",
       "imageHint": "paper cups"
     },
     {
       "id": "water-glass-diamond",
       "description": "Shatkoni diamond pattern plastic water glasses",
-      "imageUrl": "https://images.unsplash.com/photo-1578403194641-efe5930b202d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwbGFzdGljJTIwZ2xhc3Nlc3xlbnwwfHx8fDE3NjMyNzcyOTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1578403194641-efe5930b202d?q=80&w=2070",
       "imageHint": "plastic glasses"
     },
     {
       "id": "plastic-dron-blow",
       "description": "Various sizes of plastic and silver drons/bowls",
-      "imageUrl": "https://images.unsplash.com/photo-1572186897334-cb0ad620e270?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwbGFzdGljJTIwYm93bHN8ZW58MHx8fHwxNzYzMjc3Mjk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1572186897334-cb0ad620e270?q=80&w=2070",
       "imageHint": "plastic bowls"
     }
   ]
