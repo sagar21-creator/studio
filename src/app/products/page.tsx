@@ -10,6 +10,9 @@ import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { useStaggeredFadeIn } from '@/hooks/use-gsap-animation';
 import { useEffect, useRef } from 'react';
 import { gsap } from 'gsap';
+import { ScrollTrigger } from 'gsap/ScrollTrigger';
+
+gsap.registerPlugin(ScrollTrigger);
 
 // We can't export metadata from a client component, but we can keep it for reference
 // export const metadata: Metadata = {
