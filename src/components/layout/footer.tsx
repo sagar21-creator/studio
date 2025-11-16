@@ -20,7 +20,6 @@ export default function Footer() {
             <Link href="/" className="text-sm hover:text-primary transition-colors">Home</Link>
             <Link href="/products" className="text-sm hover:text-primary transition-colors">Products</Link>
             <Link href="/contact" className="text-sm hover:text-primary transition-colors">Contact</Link>
-            <Link href="/seo-tools" className="text-sm hover:text-primary transition-colors">SEO Tools</Link>
           </div>
           <div className="grid gap-4">
             <h3 className="font-semibold font-headline">Contact Us</h3>

@@ -15,7 +15,6 @@ const navLinks = [
   { href: '/', label: 'Home' },
   { href: '/products', label: 'Products' },
   { href: '/contact', label: 'Contact' },
-  { href: '/seo-tools', label: 'SEO Tools' },
 ];
 
 export default function Header() {

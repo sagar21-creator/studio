@@ -38,7 +38,7 @@ export const products: Product[] = [
   },
   {
     id: 'water-glass-diamond',
-    name: 'Water Glasses',
+    name: 'Disposal Cup',
     description: 'Stylish diamond-patterned plastic water glasses for drinking water or juice.',
     price: 35,
   },
