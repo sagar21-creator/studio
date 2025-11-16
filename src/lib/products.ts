@@ -32,8 +32,8 @@ export const products: Product[] = [
   },
   {
     id: 'paper-glass-55',
-    name: 'Paper Glasses (55ml Pack)',
-    description: 'A bulk pack of 55ml paper glasses, suitable for serving tea, coffee, or water.',
+    name: 'Tea & Coffee Paper Cups',
+    description: 'A bulk pack of 55ml paper cups, perfect for serving hot tea and coffee.',
     price: 1100,
   },
   {
