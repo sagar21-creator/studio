@@ -8,13 +8,13 @@
     },
     {
       "id": "plastic-carry-bag",
-      "description": "Clean, folded colorful plastic carry bags.",
-      "imageUrl": "https://images.unsplash.com/photo-1559798634-9dc5b3dba3c4?q=80&w=600",
-      "imageHint": "plastic bags"
+      "description": "A person holding a reusable plastic grocery bag.",
+      "imageUrl": "https://images.unsplash.com/photo-1594326979632-0ed00998c7dc?q=80&w=600",
+      "imageHint": "grocery bag"
     },
     {
       "id": "paper-dish-silver",
-      "description": "A stack of white disposable paper plates.",
+      "description": "A stack of white disposable paper plates for snacks.",
       "imageUrl": "https://images.unsplash.com/photo-1576365503602-7327d056d159?q=80&w=600",
       "imageHint": "paper plates"
     },
