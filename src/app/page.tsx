@@ -57,7 +57,7 @@ export default function Home() {
             </p>
           </div>
           <div className="grid gap-8 md:grid-cols-3">
-            <div className="animate-in fade-in slide-in-from-left-12 duration-1000">
+            <div className="animate-in fade-in slide-in-from-bottom-12 duration-1000" style={{ animationDelay: `100ms` }}>
               <Card className="text-center bg-card/50 backdrop-blur-sm border-border/50 hover:shadow-lg transition-shadow h-full">
                 <CardHeader>
                   <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-primary/20 text-primary-foreground">
@@ -70,7 +70,7 @@ export default function Home() {
                 </CardContent>
               </Card>
             </div>
-            <div className="animate-in fade-in slide-in-from-bottom-12 duration-1000 delay-200">
+            <div className="animate-in fade-in slide-in-from-bottom-12 duration-1000" style={{ animationDelay: `200ms` }}>
               <Card className="text-center bg-card/50 backdrop-blur-sm border-border/50 hover:shadow-lg transition-shadow h-full">
                 <CardHeader>
                   <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-primary/20 text-primary-foreground">
@@ -83,7 +83,7 @@ export default function Home() {
                 </CardContent>
               </Card>
             </div>
-            <div className="animate-in fade-in slide-in-from-right-12 duration-1000 delay-400">
+            <div className="animate-in fade-in slide-in-from-bottom-12 duration-1000" style={{ animationDelay: `300ms` }}>
               <Card className="text-center bg-card/50 backdrop-blur-sm border-border/50 hover:shadow-lg transition-shadow h-full">
                 <CardHeader>
                   <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-primary/20 text-primary-foreground">
@@ -110,7 +110,7 @@ export default function Home() {
           </div>
           <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {featuredProducts.map((product, i) => (
-              <div key={product.id} className="animate-in fade-in slide-in-from-bottom-12 duration-1000" style={{ animationDelay: `${i * 200}ms` }}>
+              <div key={product.id} className="animate-in fade-in slide-in-from-bottom-12 duration-1000" style={{ animationDelay: `${i * 150}ms` }}>
                 <Card className="overflow-hidden group hover:shadow-xl transition-all duration-300 ease-in-out transform hover:-translate-y-2 h-full">
                   <CardHeader className="p-0">
                     <div className="aspect-w-16 aspect-h-9 overflow-hidden">
